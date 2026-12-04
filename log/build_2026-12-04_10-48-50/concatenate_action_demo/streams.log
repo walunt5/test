@@ -1,0 +1,25 @@
+[0.007s] Invoking command in '/home/xie/xjb_personal/test/build/concatenate_action_demo': CMAKE_PREFIX_PATH=/home/xie/xjb_personal/test/install/concatenate_interfaces:/home/xie/xjb_personal/test/install/concatenate_bt_demo:/home/xie/xjb_personal/test/install/concatenate_action_demo:/opt/ros/humble /usr/bin/cmake --build /home/xie/xjb_personal/test/build/concatenate_action_demo -- -j32 -l32
+[0.038s] [35m[1mConsolidate compiler generated dependencies of target concatenate_client[0m
+[0.048s] [ 50%] Built target concatenate_server
+[0.052s] [100%] Built target concatenate_client
+[0.060s] Invoked command in '/home/xie/xjb_personal/test/build/concatenate_action_demo' returned '0': CMAKE_PREFIX_PATH=/home/xie/xjb_personal/test/install/concatenate_interfaces:/home/xie/xjb_personal/test/install/concatenate_bt_demo:/home/xie/xjb_personal/test/install/concatenate_action_demo:/opt/ros/humble /usr/bin/cmake --build /home/xie/xjb_personal/test/build/concatenate_action_demo -- -j32 -l32
+[0.061s] Invoking command in '/home/xie/xjb_personal/test/build/concatenate_action_demo': CMAKE_PREFIX_PATH=/home/xie/xjb_personal/test/install/concatenate_interfaces:/home/xie/xjb_personal/test/install/concatenate_bt_demo:/home/xie/xjb_personal/test/install/concatenate_action_demo:/opt/ros/humble /usr/bin/cmake --install /home/xie/xjb_personal/test/build/concatenate_action_demo
+[0.067s] -- Install configuration: ""
+[0.067s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/lib/concatenate_action_demo/concatenate_server
+[0.067s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/lib/concatenate_action_demo/concatenate_client
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/ament_index/resource_index/package_run_dependencies/concatenate_action_demo
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/ament_index/resource_index/parent_prefix_path/concatenate_action_demo
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/environment/ament_prefix_path.sh
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/environment/ament_prefix_path.dsv
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/environment/path.sh
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/environment/path.dsv
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/local_setup.bash
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/local_setup.sh
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/local_setup.zsh
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/local_setup.dsv
+[0.068s] -- Installing: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/package.dsv
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/ament_index/resource_index/packages/concatenate_action_demo
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/cmake/concatenate_action_demoConfig.cmake
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/cmake/concatenate_action_demoConfig-version.cmake
+[0.068s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_action_demo/share/concatenate_action_demo/package.xml
+[0.070s] Invoked command in '/home/xie/xjb_personal/test/build/concatenate_action_demo' returned '0': CMAKE_PREFIX_PATH=/home/xie/xjb_personal/test/install/concatenate_interfaces:/home/xie/xjb_personal/test/install/concatenate_bt_demo:/home/xie/xjb_personal/test/install/concatenate_action_demo:/opt/ros/humble /usr/bin/cmake --install /home/xie/xjb_personal/test/build/concatenate_action_demo

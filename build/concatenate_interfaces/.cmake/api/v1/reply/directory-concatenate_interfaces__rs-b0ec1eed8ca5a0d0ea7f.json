@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "concatenate_interfaces__rs",
+		"source" : "/home/xie/xjb_personal/test/build/concatenate_interfaces/concatenate_interfaces__rs"
+	}
+}

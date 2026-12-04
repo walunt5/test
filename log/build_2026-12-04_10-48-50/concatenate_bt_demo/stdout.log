@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target concatenate_bt[0m
+[100%] Built target concatenate_bt
+-- Install configuration: ""
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/lib/concatenate_bt_demo/concatenate_bt
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/config
+-- Installing: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/config/cancel_tree.xml
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/config/demo_tree.xml
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/ament_index/resource_index/package_run_dependencies/concatenate_bt_demo
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/ament_index/resource_index/parent_prefix_path/concatenate_bt_demo
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/environment/ament_prefix_path.sh
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/environment/path.sh
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/environment/path.dsv
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/local_setup.bash
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/local_setup.sh
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/local_setup.zsh
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/local_setup.dsv
+-- Installing: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/package.dsv
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/ament_index/resource_index/packages/concatenate_bt_demo
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/cmake/concatenate_bt_demoConfig.cmake
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/cmake/concatenate_bt_demoConfig-version.cmake
+-- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/package.xml

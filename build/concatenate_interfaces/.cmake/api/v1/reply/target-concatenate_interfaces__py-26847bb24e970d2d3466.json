@@ -1,0 +1,79 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/home/xie/xjb_personal/test/build/concatenate_interfaces/concatenate_interfaces__py/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 34,
+				"parent" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "concatenate_interfaces::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "concatenate_interfaces__py::@99ba6308b5208549b6fe",
+	"name" : "concatenate_interfaces__py",
+	"paths" : 
+	{
+		"build" : "concatenate_interfaces__py",
+		"source" : "/home/xie/xjb_personal/test/build/concatenate_interfaces/concatenate_interfaces__py"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/xie/xjb_personal/test/build/concatenate_interfaces/concatenate_interfaces__py/CMakeFiles/concatenate_interfaces__py",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/xie/xjb_personal/test/build/concatenate_interfaces/concatenate_interfaces__py/CMakeFiles/concatenate_interfaces__py.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/xie/xjb_personal/test/build/concatenate_interfaces/rosidl_generator_py/concatenate_interfaces/_concatenate_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

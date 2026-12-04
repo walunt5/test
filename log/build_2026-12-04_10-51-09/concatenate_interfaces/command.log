@@ -1,0 +1,4 @@
+Invoking command in '/home/xie/xjb_personal/test/build/concatenate_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xie/xjb_personal/test/build/concatenate_interfaces -- -j32 -l32
+Invoked command in '/home/xie/xjb_personal/test/build/concatenate_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xie/xjb_personal/test/build/concatenate_interfaces -- -j32 -l32
+Invoking command in '/home/xie/xjb_personal/test/build/concatenate_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xie/xjb_personal/test/build/concatenate_interfaces
+Invoked command in '/home/xie/xjb_personal/test/build/concatenate_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xie/xjb_personal/test/build/concatenate_interfaces

@@ -1,0 +1,12 @@
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <Sequence name="MainSequence">
+      <ConcatenateAction count="3"/>
+
+      <Fallback name="RejectThenRecover">
+        <ConcatenateAction count="11"/>
+        <ConcatenateAction count="2"/>
+      </Fallback>
+    </Sequence>
+  </BehaviorTree>
+</root>

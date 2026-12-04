@@ -1,0 +1,8 @@
+setup.py
+concatenate_interfaces/__init__.py
+concatenate_interfaces.egg-info/PKG-INFO
+concatenate_interfaces.egg-info/SOURCES.txt
+concatenate_interfaces.egg-info/dependency_links.txt
+concatenate_interfaces.egg-info/top_level.txt
+concatenate_interfaces/action/__init__.py
+concatenate_interfaces/action/_concatenate.py

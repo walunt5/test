@@ -1,0 +1,28 @@
+[0.007s] Invoking command in '/home/xie/xjb_personal/test/build/concatenate_bt_demo': CMAKE_PREFIX_PATH=/home/xie/xjb_personal/test/install/concatenate_interfaces:/home/xie/xjb_personal/test/install/concatenate_bt_demo:/home/xie/xjb_personal/test/install/concatenate_action_demo:/opt/ros/humble /usr/bin/cmake --build /home/xie/xjb_personal/test/build/concatenate_bt_demo -- -j32 -l32
+[0.047s] [ 50%] [32mBuilding CXX object CMakeFiles/concatenate_bt.dir/src/concatenate_bt.cpp.o[0m
+[3.610s] [100%] [32m[1mLinking CXX executable concatenate_bt[0m
+[3.743s] [100%] Built target concatenate_bt
+[3.751s] Invoked command in '/home/xie/xjb_personal/test/build/concatenate_bt_demo' returned '0': CMAKE_PREFIX_PATH=/home/xie/xjb_personal/test/install/concatenate_interfaces:/home/xie/xjb_personal/test/install/concatenate_bt_demo:/home/xie/xjb_personal/test/install/concatenate_action_demo:/opt/ros/humble /usr/bin/cmake --build /home/xie/xjb_personal/test/build/concatenate_bt_demo -- -j32 -l32
+[3.752s] Invoking command in '/home/xie/xjb_personal/test/build/concatenate_bt_demo': CMAKE_PREFIX_PATH=/home/xie/xjb_personal/test/install/concatenate_interfaces:/home/xie/xjb_personal/test/install/concatenate_bt_demo:/home/xie/xjb_personal/test/install/concatenate_action_demo:/opt/ros/humble /usr/bin/cmake --install /home/xie/xjb_personal/test/build/concatenate_bt_demo
+[3.756s] -- Install configuration: ""
+[3.756s] -- Installing: /home/xie/xjb_personal/test/install/concatenate_bt_demo/lib/concatenate_bt_demo/concatenate_bt
+[3.758s] -- Set runtime path of "/home/xie/xjb_personal/test/install/concatenate_bt_demo/lib/concatenate_bt_demo/concatenate_bt" to ""
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/config
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/config/cancel_tree.xml
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/config/demo_tree.xml
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/ament_index/resource_index/package_run_dependencies/concatenate_bt_demo
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/ament_index/resource_index/parent_prefix_path/concatenate_bt_demo
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/environment/ament_prefix_path.sh
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/environment/ament_prefix_path.dsv
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/environment/path.sh
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/environment/path.dsv
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/local_setup.bash
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/local_setup.sh
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/local_setup.zsh
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/local_setup.dsv
+[3.758s] -- Installing: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/package.dsv
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/ament_index/resource_index/packages/concatenate_bt_demo
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/cmake/concatenate_bt_demoConfig.cmake
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/cmake/concatenate_bt_demoConfig-version.cmake
+[3.758s] -- Up-to-date: /home/xie/xjb_personal/test/install/concatenate_bt_demo/share/concatenate_bt_demo/package.xml
+[3.760s] Invoked command in '/home/xie/xjb_personal/test/build/concatenate_bt_demo' returned '0': CMAKE_PREFIX_PATH=/home/xie/xjb_personal/test/install/concatenate_interfaces:/home/xie/xjb_personal/test/install/concatenate_bt_demo:/home/xie/xjb_personal/test/install/concatenate_action_demo:/opt/ros/humble /usr/bin/cmake --install /home/xie/xjb_personal/test/build/concatenate_bt_demo

@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-66a54a0b00e6d125f420.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "concatenate_action_demo",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_action_demo_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_action_demo_uninstall-537c8e9cfe347587388a.json",
+					"name" : "concatenate_action_demo_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_client::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_client-51d1b4a11f429723cd55.json",
+					"name" : "concatenate_client",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_server-4693eca7cafab4a6ffe3.json",
+					"name" : "concatenate_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-70a5d0cd81478de4432f.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/xie/xjb_personal/test/build/concatenate_action_demo",
+		"source" : "/home/xie/xjb_personal/test/src/concatenate_action_demo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-045c3571db3149fc4ee2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "concatenate_interfaces__py",
+					"jsonFile" : "directory-concatenate_interfaces__py-6b4c4f1bf0885fcb910a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/xie/xjb_personal/test/build/concatenate_interfaces/concatenate_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "concatenate_interfaces__rs",
+					"jsonFile" : "directory-concatenate_interfaces__rs-b0ec1eed8ca5a0d0ea7f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/xie/xjb_personal/test/build/concatenate_interfaces/concatenate_interfaces__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "concatenate_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_concatenate_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_concatenate_interfaces_egg-3d9f72dc657aa020cf96.json",
+					"name" : "ament_cmake_python_build_concatenate_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_concatenate_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_concatenate_interfaces-065e3f18b0338edf9fd3.json",
+					"name" : "ament_cmake_python_copy_concatenate_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces-72ba7e7c18f52a05e5fe.json",
+					"name" : "concatenate_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__cpp-9c83f2fd1e801ec5ae40.json",
+					"name" : "concatenate_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "concatenate_interfaces__py::@99ba6308b5208549b6fe",
+					"jsonFile" : "target-concatenate_interfaces__py-26847bb24e970d2d3466.json",
+					"name" : "concatenate_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__rosidl_generator_c-028374dfb0f4fa1ac94e.json",
+					"name" : "concatenate_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__rosidl_generator_py-63cf7c52d1414e719790.json",
+					"name" : "concatenate_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__rosidl_typesupport_c-482733b9ffa7261ec4b0.json",
+					"name" : "concatenate_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__rosidl_typesupport_c__pyext-5da975156ac2c179e3f8.json",
+					"name" : "concatenate_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__rosidl_typesupport_cpp-d45676c775b24cad92f2.json",
+					"name" : "concatenate_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__rosidl_typesupport_fastrtps_c-cfe330b7b4974b9fe2d7.json",
+					"name" : "concatenate_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__rosidl_typesupport_fastrtps_c__pyext-554b2182e0ba2497f4f8.json",
+					"name" : "concatenate_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__rosidl_typesupport_fastrtps_cpp-c1a3f90fb8d45fc6199e.json",
+					"name" : "concatenate_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__rosidl_typesupport_introspection_c-55b0dd4846137f15592c.json",
+					"name" : "concatenate_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__rosidl_typesupport_introspection_c__pyext-64d12bfd8dcd44095b57.json",
+					"name" : "concatenate_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces__rosidl_typesupport_introspection_cpp-a81b84ea7344d16a7d42.json",
+					"name" : "concatenate_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "concatenate_interfaces__rs::@a95c97010303224ac8b6",
+					"jsonFile" : "target-concatenate_interfaces__rs-7c1cff6738db05f31a94.json",
+					"name" : "concatenate_interfaces__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "concatenate_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concatenate_interfaces_uninstall-6805c09648dc2f98eeb1.json",
+					"name" : "concatenate_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-0e2e9f80e04c16ace508.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/xie/xjb_personal/test/build/concatenate_interfaces",
+		"source" : "/home/xie/xjb_personal/test/src/concatenate_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -1,0 +1,4 @@
+source;share/concatenate_bt_demo/local_setup.bash
+source;share/concatenate_bt_demo/local_setup.dsv
+source;share/concatenate_bt_demo/local_setup.sh
+source;share/concatenate_bt_demo/local_setup.zsh
